@@ -1,0 +1,126 @@
+/* ---------- Global Styles ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* ---------- Header ---------- */
+header {
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+.role {
+    font-size: 1.1rem;
+    margin-top: 5px;
+}
+
+.tagline {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.theme-btn {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* ---------- Sections ---------- */
+section {
+    padding: 30px;
+    margin: 20px auto;
+    max-width: 900px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    margin-bottom: 15px;
+    color: #4CAF50;
+}
+
+/* ---------- Skills ---------- */
+.skills-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+}
+
+.skills-list li {
+    background: #e8f5e9;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ---------- Projects ---------- */
+.project-card {
+    background: #f1f1f1;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid #4CAF50;
+    border-radius: 5px;
+}
+
+/* ---------- Contact ---------- */
+#contact button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* ---------- Dark Mode ---------- */
+body.dark {
+    background-color: #121212;
+    color: #f4f4f4;
+}
+
+body.dark section {
+    background: #1e1e1e;
+}
+
+body.dark footer {
+    background: black;
+}
+
+body.dark .project-card {
+    background: #2a2a2
+ 
+   
+   
+
+  
